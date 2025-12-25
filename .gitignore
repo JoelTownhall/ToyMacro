@@ -23,3 +23,11 @@ CLAUDE.md
 charts/**
 .readabs_cache/**
 model_outputs/
+
+
+
+# gemini-cli settings
+.gemini/
+
+# GitHub App credentials
+gha-creds-*.json
